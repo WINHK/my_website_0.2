@@ -1,0 +1,60 @@
+@extends('layouts.app')
+
+@section('title', 'Coursework — Portfolio')
+
+@section('content')
+<section class="pt-24 pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {{-- Breadcrumb --}}
+        <nav class="mb-8 text-sm text-gray-400">
+            <a href="{{ route('home') }}" class="hover:text-blue-400 transition">Home</a>
+            <span class="mx-2">›</span>
+            <span class="text-gray-200">Coursework</span>
+        </nav>
+
+        {{-- Header --}}
+        <div class="text-center mb-12">
+            <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">Academic</p>
+            <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">Coursework & Academic Work</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto">
+                Selected assignments, reports, and projects from my HKUST curriculum.
+            </p>
+        </div>
+
+        {{-- Coursework List --}}
+        <div class="space-y-6 max-w-4xl mx-auto">
+            @foreach($courses as $course)
+                <div class="bg-gray-900 border border-gray-800 rounded-xl p-8 hover:border-gray-700 transition">
+                    <div class="flex flex-wrap items-center gap-3 mb-3">
+                        <span class="px-3 py-1 bg-blue-500/10 border border-blue-500/30 text-blue-400 text-sm font-mono rounded">{{ $course->code }}</span>
+                        <span class="text-sm text-gray-500">{{ $course->semester }}</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-white mb-1">{{ $course->course_name }}</h3>
+                    <p class="text-gray-400 mb-3">📝 {{ $course->assignment_title }}</p>
+                    <p class="text-sm text-gray-400 mb-4">{{ $course->description }}</p>
+
+                    {{-- Tech Tags --}}
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        @foreach($course->tech_stack as $tech)
+                            <span class="px-2 py-1 bg-gray-800 text-gray-400 text-xs rounded">{{ $tech }}</span>
+                        @endforeach
+                    </div>
+
+                    {{-- Links --}}
+                    <div class="flex flex-wrap gap-4">
+                        @if($course->pdf_url)
+                            <a href="{{ $course->pdf_url }}" class="text-sm text-blue-400 hover:text-blue-300 transition">📄 Download PDF</a>
+                        @endif
+                        @if($course->code_url)
+                            <a href="{{ $course->code_url }}" class="text-sm text-blue-400 hover:text-blue-300 transition">⟨/⟩ View Code</a>
+                        @endif
+                        @if($course->demo_url)
+                            <a href="{{ $course->demo_url }}" class="text-sm text-blue-400 hover:text-blue-300 transition">↗ View Demo</a>
+                        @endif
+                    </div>
+                </div>
+            @endforeach
+        </div>
+    </div>
+</section>
+@endsection
