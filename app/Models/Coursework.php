@@ -3,22 +3,23 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 
 class Coursework extends Model
 {
-    use HasFactory;
+    protected $table = 'courseworks';
 
     protected $fillable = [
         'code',
         'course_name',
         'assignment_title',
         'description',
-        'tech_stack',
         'semester',
-        'pdf_url',
+        'grade',
+        'tech_stack',
         'code_url',
         'demo_url',
+        'pdf_path',
+        'pdf_url',
         'sort_order',
     ];
 
