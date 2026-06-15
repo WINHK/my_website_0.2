@@ -70,13 +70,10 @@
                 <div class="bg-gray-900 border border-gray-800 rounded-xl p-8">
                     <div class="prose prose-invert max-w-none space-y-4">
                         <p class="text-gray-300 leading-relaxed">
-                            I'm a final-year Computer Science student at the Hong Kong University of Science and Technology, with a deep passion for building scalable, user-centric software. My academic journey has equipped me with strong fundamentals in algorithms, data structures, and system design.
+                            I am a Computer Science undergraduate at The Hong Kong University of Science and Technology (HKUST), specializing in full-stack web architectures, interactive application development, and game programming. 
                         </p>
                         <p class="text-gray-300 leading-relaxed">
-                            Beyond the classroom, I actively contribute to open-source projects and participate in hackathons. I believe in writing clean, maintainable code and designing systems that make a real difference.
-                        </p>
-                        <p class="text-gray-300 leading-relaxed">
-                            When I'm not coding, you'll find me exploring Hong Kong's hiking trails, reading about emerging technologies, or experimenting with new programming frameworks.
+                            Backed by strong core fundamentals in algorithms and system administration, I build scalable systems using Laravel (PHP), Bootstrap, Python, and C++, alongside deploying custom Linux server environments. I am actively seeking software trainee opportunities where I can apply my development toolkit to build high utility, user centric software solutions.
                         </p>
                     </div>
                 </div>
