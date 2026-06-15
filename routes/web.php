@@ -17,6 +17,7 @@ use App\Http\Controllers\Admin\CourseworkController as AdminCourseworkController
 use App\Http\Controllers\Admin\CvController;
 use App\Http\Controllers\Admin\MessageController;
 use App\Http\Controllers\Admin\FileController;
+use App\Http\Controllers\CvDownloadController;
 
 // 前台頁面
 Route::get('/', [PageController::class, 'home'])->name('home');
@@ -25,6 +26,7 @@ Route::get('/skills', [PageController::class, 'skills'])->name('skills');
 Route::get('/coursework', [PageController::class, 'coursework'])->name('coursework');
 Route::get('/resume', [PageController::class, 'resume'])->name('resume');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::get('/cv/download', [CvDownloadController::class, 'download'])->name('cv.download');
 
 // 項目
 Route::get('/projects', [ProjectController::class, 'index'])->name('projects.index');
@@ -45,7 +47,8 @@ Route::prefix('admin')->middleware('auth')->name('admin.')->group(function () {
     Route::resource('skills', AdminSkillController::class);
     Route::resource('coursework', AdminCourseworkController::class);
     Route::get('/cv', [CvController::class, 'index'])->name('cv.index');
-    Route::post('/cv', [CvController::class, 'upload'])->name('cv.upload');
+    Route::post('/cv/upload', [CvController::class, 'upload'])->name('cv.upload');
+    Route::get('/cv/download', [CvController::class, 'download'])->name('cv.download');
     Route::get('/messages', [MessageController::class, 'index'])->name('messages.index');
     Route::delete('/messages/{message}', [MessageController::class, 'destroy'])->name('messages.destroy');
     Route::get('/files', [FileController::class, 'index'])->name('files.index');

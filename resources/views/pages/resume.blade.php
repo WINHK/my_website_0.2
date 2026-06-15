@@ -118,10 +118,15 @@
             <div class="text-center bg-gray-900 border border-gray-800 rounded-xl p-8">
                 <div class="text-4xl mb-3">📄</div>
                 <p class="text-gray-400 text-sm mb-4">CV Preview — PDF Document</p>
-                <a href="#" class="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition">
-                    ⬇ Download CV (PDF)
-                </a>
-                <p class="text-xs text-gray-500 mt-3">Last updated: May 2026</p>
+
+                @if(Storage::disk('public')->exists('cv/current_cv.pdf'))
+                    <a href="{{ route('cv.download') }}" class="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition">
+                        ⬇ Download CV (PDF)
+                    </a>
+                    <p class="text-xs text-gray-500 mt-3">Last updated: {{ date('F Y', Storage::disk('public')->lastModified('cv/current_cv.pdf')) }}</p>
+                @else
+                    <p class="text-gray-500 text-sm">CV is not available for download yet.</p>
+                @endif
             </div>
         </div>
     </div>

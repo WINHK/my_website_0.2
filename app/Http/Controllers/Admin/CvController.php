@@ -31,13 +31,11 @@ class CvController extends Controller
             'cv_file' => 'required|file|mimes:pdf|max:5120',
         ]);
 
-        // 刪除舊 CV
         $cvPath = 'cv/current_cv.pdf';
         if (Storage::disk('public')->exists($cvPath)) {
             Storage::disk('public')->delete($cvPath);
         }
 
-        // 儲存新 CV
         $request->file('cv_file')->storeAs('cv', 'current_cv.pdf', 'public');
 
         return redirect()->route('admin.cv.index')->with('success', '履歷已成功上傳！');
