@@ -29,7 +29,7 @@
                     <div class="w-32 h-32 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full mx-auto mb-4 flex items-center justify-center text-4xl">
                         📷
                     </div>
-                    <h3 class="text-xl font-semibold text-white">Your Name</h3>
+                    <h3 class="text-xl font-semibold text-white">Tsz Wun TAM</h3>
                     <p class="text-sm text-gray-400 mt-1">Computer Science @ HKUST · Aspiring Software Engineer</p>
 
                     <div class="mt-6 space-y-3 text-left">
