@@ -46,10 +46,7 @@
                         <p class="text-3xl font-bold text-white">8+</p>
                         <p class="text-sm text-gray-400">Tech Stacks</p>
                     </div>
-                    <div>
-                        <p class="text-3xl font-bold text-white">3.5+</p>
-                        <p class="text-sm text-gray-400">GPA</p>
-                    </div>
+
                 </div>
             </div>
 
@@ -95,6 +92,8 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             @foreach($featuredProjects as $project)
+                <x-project-card :project="$project" />
+                <x-project-card :project="$project" />
                 <x-project-card :project="$project" />
             @endforeach
         </div>
@@ -171,7 +170,7 @@
                         <p class="text-gray-400 mt-1">Hong Kong University of Science and Technology</p>
                         <div class="mt-4 space-y-2 text-sm text-gray-400">
                             <p>📅 2022 – 2026 (Expected)</p>
-                            <p>📊 GPA: 3.5 / 4.3</p>
+                            
                             <p>📍 Clear Water Bay, Hong Kong</p>
                         </div>
                     </div>

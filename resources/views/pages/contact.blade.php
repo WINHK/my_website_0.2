@@ -31,14 +31,14 @@
                         <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400">✉</div>
                         <div>
                             <p class="text-sm text-gray-400">Email</p>
-                            <p class="text-gray-200">yourname@connect.ust.hk</p>
+                            <p class="text-gray-200">twtamaa@connect.edu.hk</p>
                         </div>
                     </div>
                     <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
                         <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400">⟨/⟩</div>
                         <div>
                             <p class="text-sm text-gray-400">GitHub</p>
-                            <p class="text-gray-200">github.com/yourname</p>
+                            <p class="text-gray-200">github.com/WINHK</p>
                         </div>
                     </div>
                     <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
