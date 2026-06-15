@@ -27,6 +27,8 @@ Route::get('/coursework', [PageController::class, 'coursework'])->name('coursewo
 Route::get('/resume', [PageController::class, 'resume'])->name('resume');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::get('/cv/download', [CvDownloadController::class, 'download'])->name('cv.download');
+Route::get('/', [ProjectController::class, 'home'])->name('home');
+Route::get('/projects', [ProjectController::class, 'index'])->name('projects.index');
 
 // 項目
 Route::get('/projects', [ProjectController::class, 'index'])->name('projects.index');

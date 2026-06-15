@@ -93,8 +93,6 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             @foreach($featuredProjects as $project)
                 <x-project-card :project="$project" />
-                <x-project-card :project="$project" />
-                <x-project-card :project="$project" />
             @endforeach
         </div>
 
