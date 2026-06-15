@@ -42,10 +42,10 @@
                         </div>
                     </div>
                     <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
-                        <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400 font-bold text-xs">in</div>
+                        <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400 font-bold text-xs">IG</div>
                         <div>
-                            <p class="text-sm text-gray-400">LinkedIn</p>
-                            <p class="text-gray-200">linkedin.com/in/yourname</p>
+                            <p class="text-sm text-gray-400">Instagram</p>
+                            <p class="text-gray-200">winhk520</p>
                         </div>
                     </div>
                     <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">

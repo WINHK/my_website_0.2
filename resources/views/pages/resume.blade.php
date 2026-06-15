@@ -32,7 +32,7 @@
                     <p class="text-blue-400 text-sm">Hong Kong University of Science and Technology</p>
                     <p class="text-gray-500 text-sm mt-1">Sep 2022 — Jun 2026 (Expected)</p>
                     <p class="text-gray-400 text-sm mt-3">
-                        Major GPA: 3.5/4.3. Dean's List 2023–2024. Relevant coursework: Data Structures, Algorithms, Database Systems, Machine Learning, Operating Systems, Software Engineering.
+                        Dean's List 2023–2024. Relevant coursework: Data Structures, Algorithms, Database Systems, Machine Learning, Operating Systems, Software Engineering.
                     </p>
                 </div>
             </div>
