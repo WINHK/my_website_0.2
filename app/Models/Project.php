@@ -20,6 +20,7 @@ class Project extends Model
         'features',
         'challenges',
         'screenshots',
+        'thumbnail',
         'github_url',
         'live_url',
         'report_url',
@@ -39,4 +40,37 @@ class Project extends Model
         'screenshots' => 'array',
         'is_featured' => 'boolean',
     ];
+
+    /**
+     * Get the thumbnail URL (supports both external URLs and local storage paths)
+     */
+    public function getThumbnailUrlAttribute(): ?string
+    {
+        if (!$this->thumbnail) {
+            return null;
+        }
+
+        if (filter_var($this->thumbnail, FILTER_VALIDATE_URL)) {
+            return $this->thumbnail;
+        }
+
+        return asset('storage/' . $this->thumbnail);
+    }
+
+    /**
+     * Get screenshot URLs (supports both external URLs and local storage paths)
+     */
+    public function getScreenshotUrlsAttribute(): array
+    {
+        if (!$this->screenshots) {
+            return [];
+        }
+
+        return array_map(function ($screenshot) {
+            if (filter_var($screenshot, FILTER_VALIDATE_URL)) {
+                return $screenshot;
+            }
+            return asset('storage/' . $screenshot);
+        }, $this->screenshots);
+    }
 }

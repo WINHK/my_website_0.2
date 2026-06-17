@@ -1,11 +1,5 @@
 <?php
 
-//use Illuminate\Support\Facades\Route;
-
-//Route::get('/', function () {
-    //return view('welcome');
-//});
-
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\ProjectController;
@@ -20,15 +14,13 @@ use App\Http\Controllers\Admin\FileController;
 use App\Http\Controllers\CvDownloadController;
 
 // 前台頁面
-Route::get('/', [PageController::class, 'home'])->name('home');
+Route::get('/', [ProjectController::class, 'home'])->name('home');
 Route::get('/about', [PageController::class, 'about'])->name('about');
 Route::get('/skills', [PageController::class, 'skills'])->name('skills');
 Route::get('/coursework', [PageController::class, 'coursework'])->name('coursework');
 Route::get('/resume', [PageController::class, 'resume'])->name('resume');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::get('/cv/download', [CvDownloadController::class, 'download'])->name('cv.download');
-Route::get('/', [ProjectController::class, 'home'])->name('home');
-Route::get('/projects', [ProjectController::class, 'index'])->name('projects.index');
 
 // 項目
 Route::get('/projects', [ProjectController::class, 'index'])->name('projects.index');
@@ -46,6 +38,7 @@ Route::post('/admin/logout', [DashboardController::class, 'logout'])->name('admi
 Route::prefix('admin')->middleware('auth')->name('admin.')->group(function () {
     Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
     Route::resource('projects', AdminProjectController::class);
+    Route::patch('/projects/{project}/toggle-featured', [AdminProjectController::class, 'toggleFeatured'])->name('projects.toggle-featured');
     Route::resource('skills', AdminSkillController::class);
     Route::resource('coursework', AdminCourseworkController::class);
     Route::get('/cv', [CvController::class, 'index'])->name('cv.index');

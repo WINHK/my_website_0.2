@@ -4,28 +4,18 @@
 
 @section('content')
 <section class="pt-24 pb-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {{-- Breadcrumb --}}
-        <nav class="mb-8 text-sm text-gray-400">
-            <a href="{{ route('home') }}" class="hover:text-blue-400 transition">Home</a>
-            <span class="mx-2">›</span>
-            <span class="text-gray-200">Projects</span>
-        </nav>
-
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {{-- Header --}}
         <div class="text-center mb-12">
-            <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">My Work</p>
-            <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">Projects</h1>
-            <p class="text-gray-400 max-w-2xl mx-auto">
-                Explore my portfolio of academic, personal, and professional projects.
-            </p>
+            <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">My Projects</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto">A collection of academic and personal projects showcasing my skills and experience.</p>
         </div>
 
         {{-- Category Filter --}}
-        <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <div class="flex flex-wrap justify-center gap-2 mb-10">
             <a href="{{ route('projects.index') }}"
                class="px-4 py-2 rounded-lg text-sm font-medium transition {{ !$category ? 'bg-blue-600 text-white' : 'bg-gray-800 text-gray-300 hover:bg-gray-700' }}">
-                All Projects
+                All
             </a>
             @foreach($categories as $cat)
                 <a href="{{ route('projects.index', ['category' => $cat]) }}"
@@ -36,11 +26,17 @@
         </div>
 
         {{-- Project Grid --}}
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            @foreach($projects as $project)
-                <x-project-card :project="$project" />
-            @endforeach
-        </div>
+        @if($projects->count() > 0)
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                @foreach($projects as $project)
+                    <x-project-card :project="$project" />
+                @endforeach
+            </div>
+        @else
+            <div class="text-center py-16">
+                <p class="text-gray-500 text-lg">No projects found in this category.</p>
+            </div>
+        @endif
     </div>
 </section>
 @endsection
