@@ -167,7 +167,7 @@
                         <h3 class="text-xl font-semibold text-white">BSc in Computer Science</h3>
                         <p class="text-gray-400 mt-1">Hong Kong University of Science and Technology</p>
                         <div class="mt-4 space-y-2 text-sm text-gray-400">
-                            <p>📅 2022 – 2026 (Expected)</p>
+                            <p>📅 2025 – 2029 (Expected)</p>
                             
                             <p>📍 Clear Water Bay, Hong Kong</p>
                         </div>

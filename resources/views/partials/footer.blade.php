@@ -36,15 +36,13 @@
             <div>
                 <h4 class="text-sm font-semibold text-gray-200 uppercase tracking-wider mb-4">Connect</h4>
                 <ul class="space-y-2">
-                    <li><a href="#" class="text-sm text-gray-400 hover:text-blue-400 transition">GitHub</a></li>
-                    <li><a href="#" class="text-sm text-gray-400 hover:text-blue-400 transition">LinkedIn</a></li>
-                    <li><a href="mailto:yourname@connect.ust.hk" class="text-sm text-gray-400 hover:text-blue-400 transition">Email</a></li>
+                    <li><a href="mailto:twtamaa@connect.ust.hk" class="text-sm text-gray-400 hover:text-blue-400 transition">Email</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="mt-8 pt-8 border-t border-gray-800 text-center">
-            <p class="text-sm text-gray-500">© {{ date('Y') }} YourName. Built with passion at HKUST.</p>
+            <p class="text-sm text-gray-500">© {{ date('Y') }} Charlie Tam.</p>
         </div>
     </div>
 </footer>
