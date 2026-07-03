@@ -12,6 +12,10 @@ use App\Http\Controllers\Admin\CvController;
 use App\Http\Controllers\Admin\MessageController;
 use App\Http\Controllers\Admin\FileController;
 use App\Http\Controllers\CvDownloadController;
+use App\Http\Controllers\CourseworkPdfController;
+
+Route::get('/coursework/{coursework}/pdf', [CourseworkPdfController::class, 'show'])
+    ->name('coursework.pdf');
 
 // 前台頁面
 Route::get('/', [ProjectController::class, 'home'])->name('home');

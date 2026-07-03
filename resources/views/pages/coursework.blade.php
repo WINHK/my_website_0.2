@@ -47,11 +47,11 @@
 
                     {{-- Links --}}
                     <div class="flex flex-wrap gap-4">
-                        @if($course->pdf_url)
+                        @if($course->pdf_path)
                             <button onclick="togglePdf('pdf-{{ $course->id }}')" class="text-sm text-blue-400 hover:text-blue-300 transition cursor-pointer">
                                 📄 View PDF
                             </button>
-                            <a href="{{ $course->pdf_url }}" download class="text-sm text-blue-400 hover:text-blue-300 transition">
+                            <a href="{{ route('coursework.pdf', $course) }}" download class="text-sm text-blue-400 hover:text-blue-300 transition">
                                 ⬇ Download PDF
                             </a>
                         @endif
@@ -64,10 +64,10 @@
                     </div>
 
                     {{-- Embedded PDF Viewer --}}
-                    @if($course->pdf_url)
+                    @if($course->pdf_path)
                     <div id="pdf-{{ $course->id }}" class="hidden mt-4">
                         <div class="border border-gray-700 rounded-lg overflow-hidden">
-                            <iframe src="{{ $course->pdf_url }}" class="w-full h-96 md:h-screen max-h-screen" style="min-height: 500px;"></iframe>
+                            <iframe src="{{ route('coursework.pdf', $course) }}" class="w-full h-96 md:h-screen max-h-screen" style="min-height: 500px;"></iframe>
                         </div>
                     </div>
                     @endif
