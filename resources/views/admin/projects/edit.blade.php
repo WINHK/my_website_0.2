@@ -17,7 +17,7 @@
             </div>
         @endif
 
-        <form method="POST" action="{{ route('admin.projects.update', $project) }}" enctype="multipart/form-data" class="space-y-5">
+        <form id="project-form" method="POST" action="{{ route('admin.projects.update', $project) }}" enctype="multipart/form-data" class="space-y-5">
             @csrf
             @method('PUT')
 
@@ -275,7 +275,7 @@
 </div>
 
 <script>
-    document.querySelector('form').addEventListener('submit', function(e) {
+    document.getElementById('project-form').addEventListener('submit', function(e) {
         // Tech stack
         const techInput = document.getElementById('tech_stack_input');
         const techContainer = document.getElementById('tech_stack_hidden');
