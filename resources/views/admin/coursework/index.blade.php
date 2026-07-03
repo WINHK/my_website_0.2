@@ -69,8 +69,8 @@
                                 </td>
                                 <td class="px-6 py-4 text-gray-400">{{ $coursework->semester }}</td>
                                 <td class="px-6 py-4">
-                                    @if($coursework->pdf_url)
-                                        <a href="{{ $coursework->pdf_url }}" target="_blank" class="text-green-400 hover:text-green-300 text-xs">📄 View</a>
+                                    @if($coursework->pdf_path)
+                                        <a href="{{ route('coursework.pdf', $coursework) }}" target="_blank" class="text-green-400 hover:text-green-300 text-xs">📄 View</a>
                                     @else
                                         <span class="text-gray-600 text-xs">None</span>
                                     @endif
