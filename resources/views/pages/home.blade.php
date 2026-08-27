@@ -19,9 +19,7 @@
                 <h1 class="text-5xl sm:text-6xl font-bold text-white mb-4">Charlie Tam</h1>
                 <p class="text-xl text-blue-400 font-medium mb-6">💻 Computer Science Student at HKUST</p>
                 <p class="text-gray-400 text-lg leading-relaxed mb-8 max-w-lg">
-                    Passionate about building elegant software solutions, from full-stack web applications
-                    to intelligent systems. Currently pursuing my BSc in Computer Science at the
-                    Hong Kong University of Science and Technology.
+                    Hello! I am currently pursuing a Bachelor’s degree in Computer Science at The Hong Kong University of Science and Technology. Welcome to my website. I hope you can get to know me better through this website.
                 </p>
 
                 <div class="flex flex-wrap gap-4">
@@ -50,33 +48,131 @@
                 </div>
             </div>
 
-            {{-- Hero Visual --}}
-            <div class="hidden lg:flex justify-center">
-                <div class="relative">
-                    <div class="w-80 h-80 bg-gradient-to-br from-blue-600/30 to-purple-600/30 rounded-full blur-3xl absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-                    <div class="relative bg-gray-900/80 border border-gray-700 rounded-2xl p-8 backdrop-blur">
-                        <div class="text-center text-6xl mb-4">&lt;/&gt;</div>
-                        <div class="space-y-4">
-                            <div class="flex items-center gap-3 bg-gray-800/50 rounded-lg p-3">
-                                <span class="text-2xl">⚛</span>
-                                <div>
-                                    <p class="text-sm font-medium text-white">React.js</p>
-                                    <p class="text-xs text-gray-400">Frontend Dev</p>
-                                </div>
-                            </div>
-                            <div class="flex items-center gap-3 bg-gray-800/50 rounded-lg p-3">
-                                <span class="text-2xl">🐍</span>
-                                <div>
-                                    <p class="text-sm font-medium text-white">Python</p>
-                                    <p class="text-xs text-gray-400">AI / Backend</p>
-                                </div>
-                            </div>
+{{-- Hero Visual --}}
+<div class="hidden lg:flex justify-center">
+    <div class="relative w-full max-w-md">
+
+        {{-- Background Glow --}}
+        <div class="absolute -inset-6 bg-gradient-to-r from-blue-600/30 via-purple-600/30 to-cyan-500/30 rounded-3xl blur-3xl"></div>
+
+        {{-- Floating Badge 1 --}}
+        <div class="absolute -top-6 -left-8 bg-gray-900 border border-blue-500/40 rounded-xl px-4 py-3 shadow-lg shadow-blue-500/10 rotate-[-6deg]">
+            <p class="text-xs text-gray-400">Currently learning</p>
+            <p class="text-sm font-semibold text-blue-400">AI + Full Stack</p>
+        </div>
+
+        {{-- Floating Badge 2 --}}
+        <div class="absolute -bottom-6 -right-8 bg-gray-900 border border-purple-500/40 rounded-xl px-4 py-3 shadow-lg shadow-purple-500/10 rotate-[6deg]">
+            <p class="text-xs text-gray-400">Based in</p>
+            <p class="text-sm font-semibold text-purple-400">HKUST CS</p>
+        </div>
+
+        {{-- Main Developer Card --}}
+        <div class="relative bg-gray-950/90 border border-gray-700 rounded-2xl overflow-hidden backdrop-blur shadow-2xl">
+
+            {{-- Window Header --}}
+            <div class="flex items-center justify-between px-5 py-4 border-b border-gray-800 bg-gray-900/80">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 bg-red-400 rounded-full"></span>
+                    <span class="w-3 h-3 bg-yellow-400 rounded-full"></span>
+                    <span class="w-3 h-3 bg-green-400 rounded-full"></span>
+                </div>
+
+                <p class="text-xs text-gray-400 font-mono">
+                    charlie.dev
+                </p>
+            </div>
+
+            {{-- Code Area --}}
+            <div class="p-6 font-mono">
+
+                <div class="flex items-center gap-2 mb-5">
+                    <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+                    <span class="text-xs text-green-400">System online</span>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                    <p>
+                        <span class="text-purple-400">const</span>
+                        <span class="text-blue-300"> developer</span>
+                        <span class="text-gray-400"> = </span>
+                        <span class="text-yellow-300">'Charlie Tam'</span>
+                    </p>
+
+                    <p>
+                        <span class="text-purple-400">role</span>
+                        <span class="text-gray-400">:</span>
+                        <span class="text-green-300"> 'CS Student @ HKUST'</span>
+                    </p>
+
+                    <p>
+                        <span class="text-purple-400">focus</span>
+                        <span class="text-gray-400">:</span>
+                        <span class="text-green-300"> ['Web', 'Backend', 'Game', 'APP']</span>
+                    </p>
+
+                    <p class="text-gray-500">// Hello !!</p>
+                </div>
+
+                {{-- Progress Section --}}
+                <div class="mt-6 space-y-4">
+
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-gray-300">Frontend</span>
+                            <span class="text-blue-400">80%</span>
+                        </div>
+                        <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                            <div class="h-full w-[80%] bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full"></div>
                         </div>
                     </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-gray-300">Backend</span>
+                            <span class="text-purple-400">55%</span>
+                        </div>
+                        <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                            <div class="h-full w-[55%] bg-gradient-to-r from-purple-500 to-pink-400 rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs mb-1">
+                            <span class="text-gray-300">Game</span>
+                            <span class="text-green-400">50%</span>
+                        </div>
+                        <div class="h-2 bg-gray-800 rounded-full overflow-hidden">
+                            <div class="h-full w-[50%] bg-gradient-to-r from-green-500 to-emerald-400 rounded-full"></div>
+                        </div>
+                    </div>
+
                 </div>
+
+                {{-- Tech Pills --}}
+                <div class="flex flex-wrap gap-2 mt-6">
+                    <span class="px-3 py-1 bg-blue-500/10 border border-blue-500/30 rounded-full text-xs text-blue-300">
+                        Laravel
+                    </span>
+
+                    <span class="px-3 py-1 bg-cyan-500/10 border border-cyan-500/30 rounded-full text-xs text-cyan-300">
+                        React
+                    </span>
+
+                    <span class="px-3 py-1 bg-yellow-500/10 border border-yellow-500/30 rounded-full text-xs text-yellow-300">
+                        Mariadb
+                    </span>
+
+                    <span class="px-3 py-1 bg-purple-500/10 border border-purple-500/30 rounded-full text-xs text-purple-300">
+                        AI
+                    </span>
+                </div>
+
             </div>
         </div>
     </div>
+</div>
+
 </section>
 
 {{-- Featured Projects --}}
@@ -149,9 +245,16 @@
 {{-- Education --}}
 <section class="py-20 bg-gray-900/50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
         <div class="text-center mb-12">
-            <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">Education</p>
-            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Academic Background</h2>
+            <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">
+                Education
+            </p>
+
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+                Academic Background
+            </h2>
+
             <p class="text-gray-400 max-w-2xl mx-auto">
                 My academic journey at one of Asia's top research universities.
             </p>
@@ -160,21 +263,29 @@
         <div class="max-w-2xl mx-auto">
             <div class="bg-gray-900 border border-gray-800 rounded-xl p-8">
                 <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 bg-blue-600/20 rounded-lg flex items-center justify-center text-blue-400 font-bold text-sm flex-shrink-0">
-                        HKUST
+
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center flex-shrink-0 overflow-hidden">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTGcjtcTA8RuP2T6F6VYmHA-mDd2DLJfl1XKy0BMlBhQ&s"
+                            alt="HKUST Logo"
+                            class="w-10 h-10 object-contain"
+                        >
                     </div>
+
                     <div>
-                        <h3 class="text-xl font-semibold text-white">BSc in Computer Science</h3>
-                        <p class="text-gray-400 mt-1">Hong Kong University of Science and Technology</p>
-                        <div class="mt-4 space-y-2 text-sm text-gray-400">
-                            <p>📅 2025 – 2029 (Expected)</p>
-                            
-                            <p>📍 Clear Water Bay, Hong Kong</p>
-                        </div>
+                        <h3 class="text-xl font-semibold text-white">
+                            BSc in Computer Science
+                        </h3>
+
+                        <p class="text-gray-400 mt-1">
+                            Hong Kong University of Science and Technology
+                        </p>
                     </div>
+
                 </div>
             </div>
         </div>
+
     </div>
 </section>
 
