@@ -40,7 +40,6 @@
                 <div class="border-l-2 border-blue-500/50 pl-6">
                     <h3 class="text-lg font-medium text-white">BEng/BSc in Computer Science</h3>
                     <p class="text-blue-400 text-sm">The Hong Kong University of Science and Technology</p>
-                    <p class="text-gray-500 text-sm mt-1">2025 — Present (Year 2)</p>
                 </div>
             </div>
 
