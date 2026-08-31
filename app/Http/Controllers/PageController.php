@@ -47,4 +47,9 @@ class PageController extends Controller
     {
         return view('pages.contact');
     }
+
+    public function deep()
+    {
+        return view('pages.deep');
+    }
 }

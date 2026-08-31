@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Skills — Portfolio')
+@section('title', 'Skills')
 
 @section('content')
 <section class="pt-24 pb-20">

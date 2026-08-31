@@ -24,6 +24,7 @@ Route::get('/skills', [PageController::class, 'skills'])->name('skills');
 Route::get('/coursework', [PageController::class, 'coursework'])->name('coursework');
 Route::get('/resume', [PageController::class, 'resume'])->name('resume');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::get('/deep', [PageController::class, 'deep'])->name('deep');
 Route::get('/cv/download', [CvDownloadController::class, 'download'])->name('cv.download');
 
 // 項目

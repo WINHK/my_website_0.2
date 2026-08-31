@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Home — Portfolio')
+@section('title', 'Home')
 
 @section('content')
 {{-- Hero Section --}}
