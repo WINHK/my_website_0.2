@@ -3,53 +3,147 @@
 @section('title', 'Contact')
 
 @section('content')
-<section class="pt-24 pb-20">
+<section class="pt-24 pb-20 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {{-- Breadcrumb --}}
-        <nav class="mb-8 text-sm text-gray-400">
-            <a href="{{ route('home') }}" class="hover:text-blue-400 transition">Home</a>
-            <span class="mx-2">›</span>
-            <span class="text-gray-200">Contact</span>
-        </nav>
 
-        {{-- Header --}}
-        <div class="text-center mb-12">
-            <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">Reach Out</p>
-            <h1 class="text-3xl sm:text-4xl font-bold text-white mb-4">Get in Touch</h1>
-            <p class="text-gray-400 max-w-2xl mx-auto">
-                Have a question or opportunity? I'd love to hear from you.
-            </p>
+        {{-- Page introduction --}}
+        <div data-page-intro>
+            {{-- Breadcrumb --}}
+            <nav
+                data-page-intro-item
+                class="mb-8 text-sm text-gray-400"
+                aria-label="Breadcrumb"
+            >
+                <a
+                    href="{{ route('home') }}"
+                    data-motion-link
+                    class="inline-block hover:text-blue-400 transition-colors"
+                >
+                    Home
+                </a>
+
+                <span class="mx-2" aria-hidden="true">›</span>
+                <span class="text-gray-200">Contact</span>
+            </nav>
+
+            {{-- Header --}}
+            <div class="text-center mb-12">
+                <p
+                    data-page-intro-item
+                    class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2"
+                >
+                    Reach Out
+                </p>
+
+                <h1
+                    data-page-intro-item
+                    class="text-3xl sm:text-4xl font-bold text-white mb-4"
+                >
+                    Get in Touch
+                </h1>
+
+                <p
+                    data-page-intro-item
+                    class="text-gray-400 max-w-2xl mx-auto"
+                >
+                    Have a question or opportunity? I'd love to hear
+                    from you.
+                </p>
+            </div>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
-            {{-- Contact Info --}}
-            <div class="space-y-6">
-                <h3 class="text-xl font-semibold text-white mb-6">Contact Information</h3>
 
-                <div class="space-y-4">
-                    <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
-                        <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400">✉</div>
-                        <div>
-                            <p class="text-sm text-gray-400">Email</p>
-                            <p class="text-gray-200">twtamaa@connect.edu.hk</p>
+            {{-- Contact information --}}
+            <div data-reveal class="space-y-6">
+                <h2 class="text-xl font-semibold text-white mb-6">
+                    Contact Information
+                </h2>
+
+                <div data-list-group class="space-y-4">
+                    {{-- Email --}}
+                    <a
+                        href="mailto:twtamaa@connect.ust.hk"
+                        data-list-item
+                        data-hover-card
+                        data-motion-icon-parent
+                        class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4 hover:border-blue-500/40 transition-colors"
+                    >
+                        <div
+                            data-motion-icon
+                            class="shrink-0 w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400"
+                        >
+                            ✉
                         </div>
-                    </div>
-                    <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
-                        <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400">⟨/⟩</div>
+
+                        <div class="min-w-0">
+                            <p class="text-sm text-gray-400">Email</p>
+                            <p class="text-gray-200 break-all">
+                                twtamaa@connect.ust.hk
+                            </p>
+                        </div>
+                    </a>
+
+                    {{-- GitHub --}}
+                    <a
+                        href="https://github.com/WINHK"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-list-item
+                        data-hover-card
+                        data-motion-icon-parent
+                        class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4 hover:border-blue-500/40 transition-colors"
+                    >
+                        <div
+                            data-motion-icon
+                            class="shrink-0 w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400"
+                        >
+                            ⟨/⟩
+                        </div>
+
                         <div>
                             <p class="text-sm text-gray-400">GitHub</p>
                             <p class="text-gray-200">github.com/WINHK</p>
                         </div>
-                    </div>
-                    <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
-                        <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400 font-bold text-xs">IG</div>
+                    </a>
+
+                    {{-- Instagram --}}
+                    <a
+                        href="https://www.instagram.com/winhk520"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-list-item
+                        data-hover-card
+                        data-motion-icon-parent
+                        class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4 hover:border-blue-500/40 transition-colors"
+                    >
+                        <div
+                            data-motion-icon
+                            class="shrink-0 w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400 font-bold text-xs"
+                        >
+                            IG
+                        </div>
+
                         <div>
                             <p class="text-sm text-gray-400">Instagram</p>
-                            <p class="text-gray-200">winhk520</p>
+                            <p class="text-gray-200">@winhk520</p>
                         </div>
-                    </div>
-                    <div class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4">
-                        <div class="w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400">📍</div>
+                    </a>
+
+                    {{-- Location --}}
+                    <div
+                        data-list-item
+                        data-hover-card
+                        data-motion-icon-parent
+                        class="flex items-center gap-4 bg-gray-900 border border-gray-800 rounded-xl p-4 hover:border-blue-500/40 transition-colors"
+                    >
+                        <div
+                            data-motion-icon
+                            class="shrink-0 w-10 h-10 bg-blue-500/10 rounded-lg flex items-center justify-center text-blue-400"
+                        >
+                            📍
+                        </div>
+
                         <div>
                             <p class="text-sm text-gray-400">Location</p>
                             <p class="text-gray-200">Hong Kong SAR</p>
@@ -57,52 +151,170 @@
                     </div>
                 </div>
 
-                <div class="bg-green-500/10 border border-green-500/30 rounded-xl p-4 text-center">
-                    <p class="text-green-400 text-sm font-medium">Available for Internship & Graduate Opportunities</p>
+                <div
+                    data-reveal
+                    class="bg-green-500/10 border border-green-500/30 rounded-xl p-4 text-center"
+                >
+                    <div class="flex items-center justify-center gap-2">
+                        <span class="relative flex w-3 h-3">
+                            <span class="absolute inline-flex w-full h-full rounded-full bg-green-400 opacity-40"></span>
+                            <span class="relative inline-flex w-3 h-3 rounded-full bg-green-400"></span>
+                        </span>
+
+                        <p class="text-green-400 text-sm font-medium">
+                            Available for Internship &amp; Graduate
+                            Opportunities
+                        </p>
+                    </div>
                 </div>
             </div>
 
-            {{-- Contact Form --}}
-            <div class="bg-gray-900 border border-gray-800 rounded-xl p-8">
-                <h3 class="text-xl font-semibold text-white mb-6">Send a Message</h3>
+            {{-- Contact form --}}
+            <div
+                data-reveal
+                data-hover-card
+                class="bg-gray-900 border border-gray-800 rounded-xl p-6 sm:p-8 hover:border-gray-700 transition-colors"
+            >
+                <h2 class="text-xl font-semibold text-white mb-6">
+                    Send a Message
+                </h2>
 
                 @if(session('success'))
-                    <div class="mb-6 bg-green-500/10 border border-green-500/30 text-green-400 px-4 py-3 rounded-lg text-sm">
+                    <div
+                        data-reveal
+                        role="status"
+                        class="mb-6 bg-green-500/10 border border-green-500/30 text-green-400 px-4 py-3 rounded-lg text-sm"
+                    >
                         {{ session('success') }}
                     </div>
                 @endif
 
-                <form method="POST" action="{{ route('contact.store') }}" class="space-y-4">
+                @if($errors->any())
+                    <div
+                        role="alert"
+                        class="mb-6 bg-red-500/10 border border-red-500/30 text-red-400 px-4 py-3 rounded-lg text-sm"
+                    >
+                        <p class="font-medium mb-2">
+                            Please correct the following:
+                        </p>
+
+                        <ul class="list-disc list-inside space-y-1">
+                            @foreach($errors->all() as $error)
+                                <li>{{ $error }}</li>
+                            @endforeach
+                        </ul>
+                    </div>
+                @endif
+
+                <form
+                    method="POST"
+                    action="{{ route('contact.store') }}"
+                    class="space-y-4"
+                >
                     @csrf
+
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div>
-                            <label for="first_name" class="block text-sm text-gray-400 mb-1">First Name</label>
-                            <input type="text" id="first_name" name="first_name" value="{{ old('first_name') }}" required
-                                   class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 transition">
+                        <div data-form-field>
+                            <label
+                                for="first_name"
+                                class="block text-sm text-gray-400 mb-1"
+                            >
+                                First Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="first_name"
+                                name="first_name"
+                                value="{{ old('first_name') }}"
+                                required
+                                autocomplete="given-name"
+                                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition"
+                            >
                         </div>
-                        <div>
-                            <label for="last_name" class="block text-sm text-gray-400 mb-1">Last Name</label>
-                            <input type="text" id="last_name" name="last_name" value="{{ old('last_name') }}" required
-                                   class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 transition">
+
+                        <div data-form-field>
+                            <label
+                                for="last_name"
+                                class="block text-sm text-gray-400 mb-1"
+                            >
+                                Last Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="last_name"
+                                name="last_name"
+                                value="{{ old('last_name') }}"
+                                required
+                                autocomplete="family-name"
+                                class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition"
+                            >
                         </div>
                     </div>
-                    <div>
-                        <label for="email" class="block text-sm text-gray-400 mb-1">Email</label>
-                        <input type="email" id="email" name="email" value="{{ old('email') }}" required
-                               class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 transition">
+
+                    <div data-form-field>
+                        <label
+                            for="email"
+                            class="block text-sm text-gray-400 mb-1"
+                        >
+                            Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            value="{{ old('email') }}"
+                            required
+                            autocomplete="email"
+                            class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition"
+                        >
                     </div>
-                    <div>
-                        <label for="subject" class="block text-sm text-gray-400 mb-1">Subject</label>
-                        <input type="text" id="subject" name="subject" value="{{ old('subject') }}" required
-                               class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 transition">
+
+                    <div data-form-field>
+                        <label
+                            for="subject"
+                            class="block text-sm text-gray-400 mb-1"
+                        >
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            value="{{ old('subject') }}"
+                            required
+                            class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition"
+                        >
                     </div>
-                    <div>
-                        <label for="body" class="block text-sm text-gray-400 mb-1">Message</label>
-                        <textarea id="body" name="body" rows="5" required
-                                  class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 transition resize-none">{{ old('body') }}</textarea>
+
+                    <div data-form-field>
+                        <label
+                            for="body"
+                            class="block text-sm text-gray-400 mb-1"
+                        >
+                            Message
+                        </label>
+
+                        <textarea
+                            id="body"
+                            name="body"
+                            rows="5"
+                            required
+                            class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-2.5 text-gray-200 placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition resize-none"
+                        >{{ old('body') }}</textarea>
                     </div>
-                    <button type="submit" class="w-full px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition">
-                        Send Message →
+
+                    <button
+                        type="submit"
+                        data-animated-button
+                        data-arrow-link
+                        class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow-lg shadow-blue-600/20 transition-colors"
+                    >
+                        <span>Send Message</span>
+                        <span data-arrow aria-hidden="true">→</span>
                     </button>
                 </form>
             </div>
