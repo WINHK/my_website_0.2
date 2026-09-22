@@ -335,11 +335,7 @@
             class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
             @forelse($featuredProjects as $project)
-                <div
-                    data-reveal-card
-                    data-hover-card
-                    class="h-full"
-                >
+                <div class="h-full">
                     <x-project-card :project="$project" />
                 </div>
             @empty

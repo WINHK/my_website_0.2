@@ -137,6 +137,52 @@ function prepareElements() {
         transform: "translateY(25px)",
     });
 
+    prepareSelector("[data-hero-item]", {
+        opacity: "0",
+        transform: "translateY(30px)",
+    });
+
+    prepareSelector("[data-hero-card]", {
+        opacity: "0",
+        transform: "translateX(70px) scale(0.94)",
+    });
+
+    prepareSelector("[data-hero-glow]", {
+        opacity: "0",
+        transform: "scale(0.92)",
+    });
+
+    prepareSelector("[data-floating-badge]", {
+        opacity: "0",
+    });
+
+    prepareSelector("[data-featured-badge]", {
+        opacity: "0",
+        transform: "scale(0.4) rotate(-20deg)",
+    });
+
+    // Pre-hide navbar only on the first session visit before its entrance animation.
+    // On subsequent page loads within the same session the animation is skipped so
+    // the elements must remain visible.
+    if (getSessionItem("portfolio-navbar-animation-played") !== "true") {
+        prepareSelector("[data-navbar]", {
+            opacity: "0",
+            transform: "translateY(-24px)",
+        });
+        prepareSelector("[data-navbar-logo]", {
+            opacity: "0",
+            transform: "translateX(-20px)",
+        });
+        prepareSelector("[data-navbar-link]", {
+            opacity: "0",
+            transform: "translateY(-12px)",
+        });
+        prepareSelector("[data-mobile-menu-button]", {
+            opacity: "0",
+            transform: "scale(0.8)",
+        });
+    }
+
     prepareProgressBars();
     prepareFooterElements();
 }
@@ -399,6 +445,11 @@ function initializeMobileMenu(enableAnimation = true) {
             menu.style.transform = "none";
             return;
         }
+
+        // Reset any in-progress close animation so the open always starts
+        // from opacity 0 rather than from a mid-fade state.
+        menu.style.opacity = "0";
+        menu.style.transform = "";
 
         animate(
             menu,
@@ -1711,6 +1762,7 @@ function showAllElements() {
         "[data-navbar]",
         "[data-navbar-logo]",
         "[data-navbar-link]",
+        "[data-mobile-menu-button]",
         "[data-footer-column]",
         "[data-footer-bottom]",
         "[data-featured-badge]",
