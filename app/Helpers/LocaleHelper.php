@@ -39,7 +39,7 @@ class LocaleHelper
     /**
      * Get locale display name
      */
-    public static function displayName(string $locale = null): string
+    public static function displayName(?string $locale = null): string
     {
         $locale = $locale ?? self::current();
 
@@ -53,7 +53,7 @@ class LocaleHelper
     /**
      * Get locale native name
      */
-    public static function nativeName(string $locale = null): string
+    public static function nativeName(?string $locale = null): string
     {
         $locale = $locale ?? self::current();
 
@@ -67,7 +67,7 @@ class LocaleHelper
     /**
      * Get locale short code
      */
-    public static function shortCode(string $locale = null): string
+    public static function shortCode(?string $locale = null): string
     {
         $locale = $locale ?? self::current();
         return substr($locale, 0, 2);
@@ -76,7 +76,7 @@ class LocaleHelper
     /**
      * Get language URL for the given locale
      */
-    public static function url(string $locale = null): string
+    public static function url(?string $locale = null): string
     {
         $locale = $locale ?? self::current();
         return request()->fullUrlWithQuery(['lang' => $locale]);
