@@ -2,25 +2,11 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Project;
 use App\Models\Skill;
 use App\Models\Coursework;
 
 class PageController extends Controller
 {
-    public function home()
-    {
-        $featuredProjects = Project::where('is_featured', true)
-            ->where('status', 'published')
-            ->orderBy('sort_order')
-            ->take(3)
-            ->get();
-
-        $skills = Skill::orderBy('sort_order')->get()->groupBy('category');
-
-        return view('pages.home', compact('featuredProjects', 'skills'));
-    }
-
     public function about()
     {
         return view('pages.about');

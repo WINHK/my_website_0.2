@@ -16,12 +16,6 @@ class MessageController extends Controller
         return view('admin.messages', compact('messages'));
     }
 
-    public function show(Message $message)
-    {
-        $message->update(['is_read' => true]);
-        return view('admin.messages.show', compact('message'));
-    }
-
     public function destroy(Message $message)
     {
         $message->delete();

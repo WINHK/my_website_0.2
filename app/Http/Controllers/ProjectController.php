@@ -29,13 +29,14 @@ class ProjectController extends Controller
     }
 
     public function home()
-{
-    $featuredProjects = Project::where('status', 'published')
-        ->orderBy('sort_order')
-        ->take(3) 
-        ->get();
+    {
+        $featuredProjects = Project::where('is_featured', true)
+            ->where('status', 'published')
+            ->orderBy('sort_order')
+            ->take(3)
+            ->get();
 
-    return view('pages.home', compact('featuredProjects'));
-}
+        return view('pages.home', compact('featuredProjects'));
+    }
 
 }

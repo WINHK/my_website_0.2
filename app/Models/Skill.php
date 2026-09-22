@@ -13,6 +13,7 @@ class Skill extends Model
         'name',
         'category',
         'level',
+        'icon',
         'sort_order',
     ];
 }

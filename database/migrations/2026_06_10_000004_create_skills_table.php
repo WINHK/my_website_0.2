@@ -13,6 +13,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('category');
             $table->string('level'); // Advanced, Intermediate, Learning
+            $table->string('icon', 50)->nullable();
             $table->integer('sort_order')->default(0);
             $table->timestamps();
         });
