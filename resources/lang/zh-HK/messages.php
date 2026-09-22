@@ -9,6 +9,7 @@ return [
     'nav.coursework' => '課程作業',
     'nav.resume' => '履歷',
     'nav.contact' => '聯絡',
+    'nav.hire_me' => '聘請我',
 
     // 認證
     'auth.login' => '登入',
@@ -30,38 +31,102 @@ return [
     'general.loading' => '加載中...',
     'general.success' => '成功',
     'general.error' => '錯誤',
+    'general.correct_errors' => '請更正以下項目：',
 
     // 首頁
-    'home.welcome_title' => '歡迎',
+    'home.open_opportunities' => '開放實習機會',
+    'home.greeting' => '你好，我是',
+    'home.role' => '💻 香港科技大學計算機科學學生',
+    'home.bio' => '你好！我目前在香港科技大學攻讀計算機科學學士學位。歡迎來到我的網站。我希望你能通過這個網站更好地了解我。',
+    'home.view_projects' => '查看項目',
+    'home.download_cv' => '下載簡歷',
+    'home.contact_me' => '聯絡我',
+    'home.projects_count' => '10+',
+    'home.projects_label' => '項目',
+    'home.tech_stacks' => '8+',
+    'home.tech_stacks_label' => '技術棧',
+    'home.portfolio' => '作品集',
     'home.featured_projects' => '精選項目',
-    'home.view_all' => '查看所有項目',
+    'home.featured_description' => '我最近的工作精選，涵蓋網頁開發、AI/ML 和軟件工程。',
+    'home.view_all_projects' => '查看所有項目',
+    'home.expertise' => '專業知識',
+    'home.technical_skills' => '技術技能',
+    'home.skills_description' => '通過課程、項目和自學開發的核心能力。',
+    'home.see_all_skills' => '查看所有技能',
+    'home.education' => '教育',
+    'home.academic_background' => '學術背景',
+    'home.academic_description' => '我在亞洲頂級研究大學的學習之旅。',
+    'home.cta_title' => '有興趣合作嗎？',
+    'home.cta_description' => '我正在積極尋求軟件工程領域的實習和畢業機會。讓我們一起創造偉大的東西。',
+    'home.get_in_touch' => '✉ 聯絡我',
+    'home.view_resume' => '📄 查看我的履歷',
+    'home.currently_learning' => '目前正在學習',
+    'home.ai_fullstack' => 'AI + 全棧',
+    'home.based_in' => '基地',
+    'home.hkust_cs' => 'HKUST CS',
+    'home.system_online' => '系統在線',
+    'home.degree' => '計算機科學學士學位',
+    'home.university' => '香港科技大學',
+
+    // 技能部分
+    'skills.programming' => '編程',
+    'skills.programming_desc' => 'Python、Java、C++、JavaScript、TypeScript',
+    'skills.web_development' => '網頁開發',
+    'skills.web_development_desc' => 'React、Node.js、Express、HTML/CSS、REST API',
+    'skills.databases' => '數據庫',
+    'skills.databases_desc' => 'PostgreSQL、MongoDB、MySQL、Redis',
+    'skills.tools' => '工具和 DevOps',
+    'skills.tools_desc' => 'Git、Docker、Linux、AWS、CI/CD',
+    'skills.title' => '技能',
+    'skills.no_skills' => '還沒有添加技能',
+
+    // 聯絡頁面
+    'contact.title' => '聯絡',
+    'contact.reach_out' => '聯繫我',
+    'contact.get_in_touch' => '聯繫我',
+    'contact.description' => '有問題或機會？我很樂意聽到你的想法。',
+    'contact.information' => '聯絡信息',
+    'contact.send_message_section' => '發送訊息',
+    'contact.first_name' => '名字',
+    'contact.last_name' => '姓氏',
+    'contact.email' => '電郵',
+    'contact.subject' => '主題',
+    'contact.message' => '訊息',
+    'contact.send_btn' => '發送訊息',
+    'contact.available' => '開放實習和畢業機會',
+    'contact.github' => 'GitHub',
+    'contact.instagram' => 'Instagram',
+    'contact.location' => '位置',
+    'contact.email_label' => '電郵',
+    'contact.breadcrumb' => '聯絡',
 
     // 項目
     'projects.title' => '項目',
     'projects.featured' => '精選',
     'projects.all' => '所有項目',
-    'projects.no_projects' => '未找到項目',
+    'projects.no_projects' => '暫無精選項目。',
     'projects.technologies' => '技術',
+    'projects.breadcrumb' => '項目',
 
-    // 聯絡
-    'contact.title' => '聯絡',
-    'contact.name' => '名字',
-    'contact.email' => '電郵',
-    'contact.message' => '訊息',
-    'contact.send' => '發送訊息',
-    'contact.thank_you' => '感謝您的訊息！',
-
-    // 技能
-    'skills.title' => '技能',
-    'skills.no_skills' => '尚未添加技能',
+    // 課程作業
+    'coursework.title' => '課程作業',
+    'coursework.no_coursework' => '沒有可用的課程作業',
+    'coursework.breadcrumb' => '課程作業',
 
     // 履歷
     'resume.title' => '履歷',
     'resume.download' => '下載簡歷',
+    'resume.breadcrumb' => '履歷',
 
-    // 課程作業
-    'coursework.title' => '課程作業',
-    'coursework.no_coursework' => '無可用的課程作業',
+    // 頁腳
+    'footer.navigate' => '導航',
+    'footer.academic' => '學術',
+    'footer.connect' => '連接',
+    'footer.bio' => 'HKUST 計算機科學學生，熱衷於創建解決現實問題的有意義軟件。',
+    'footer.copyright' => '© :year Charlie Tam。版權所有。',
+
+    // 麵包屑
+    'breadcrumb.home' => '首頁',
 
     // 管理員
     'admin.dashboard' => '儀表板',

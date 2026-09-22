@@ -16,16 +16,14 @@
                 </a>
 
                 <p class="mt-3 text-sm leading-relaxed text-gray-400">
-                    Computer Science student at HKUST passionate about
-                    creating meaningful software that solves real-world
-                    problems.
+                    {{ __('messages.footer.bio') }}
                 </p>
             </div>
 
             {{-- Navigate --}}
             <div data-footer-column>
                 <h4 class="text-sm font-semibold text-gray-200 uppercase tracking-wider mb-4">
-                    Navigate
+                    {{ __('messages.footer.navigate') }}
                 </h4>
 
                 <ul class="space-y-2">
@@ -35,7 +33,7 @@
                             href="{{ route('home') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            Home
+                            {{ __('messages.nav.home') }}
                         </a>
                     </li>
 
@@ -45,7 +43,7 @@
                             href="{{ route('about') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            About
+                            {{ __('messages.nav.about') }}
                         </a>
                     </li>
 
@@ -55,7 +53,7 @@
                             href="{{ route('projects.index') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            Projects
+                            {{ __('messages.nav.projects') }}
                         </a>
                     </li>
 
@@ -65,7 +63,7 @@
                             href="{{ route('skills') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            Skills
+                            {{ __('messages.nav.skills') }}
                         </a>
                     </li>
                 </ul>
@@ -74,7 +72,7 @@
             {{-- Academic --}}
             <div data-footer-column>
                 <h4 class="text-sm font-semibold text-gray-200 uppercase tracking-wider mb-4">
-                    Academic
+                    {{ __('messages.footer.academic') }}
                 </h4>
 
                 <ul class="space-y-2">
@@ -84,7 +82,7 @@
                             href="{{ route('coursework') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            Coursework
+                            {{ __('messages.nav.coursework') }}
                         </a>
                     </li>
 
@@ -94,7 +92,7 @@
                             href="{{ route('resume') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            Resume
+                            {{ __('messages.nav.resume') }}
                         </a>
                     </li>
 
@@ -104,7 +102,7 @@
                             href="{{ route('contact') }}"
                             class="inline-block text-sm text-gray-400 hover:text-blue-400 transition-colors"
                         >
-                            Contact
+                            {{ __('messages.nav.contact') }}
                         </a>
                     </li>
                 </ul>
@@ -113,7 +111,7 @@
             {{-- Connect --}}
             <div data-footer-column>
                 <h4 class="text-sm font-semibold text-gray-200 uppercase tracking-wider mb-4">
-                    Connect
+                    {{ __('messages.footer.connect') }}
                 </h4>
 
                 <ul class="space-y-2">
@@ -138,7 +136,7 @@
                                 />
                             </svg>
 
-                            <span>Email</span>
+                            <span>{{ __('messages.contact.email_label') }}</span>
                         </a>
                     </li>
                 </ul>
@@ -150,7 +148,7 @@
             class="mt-8 pt-8 border-t border-gray-800 text-center"
         >
             <p class="text-sm text-gray-500">
-                © {{ date('Y') }} Charlie Tam. All rights reserved.
+                {{ __('messages.footer.copyright', ['year' => date('Y')]) }}
             </p>
         </div>
     </div>

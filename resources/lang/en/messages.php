@@ -9,6 +9,7 @@ return [
     'nav.coursework' => 'Coursework',
     'nav.resume' => 'Resume',
     'nav.contact' => 'Contact',
+    'nav.hire_me' => 'Hire Me',
 
     // Authentication
     'auth.login' => 'Log in',
@@ -30,38 +31,102 @@ return [
     'general.loading' => 'Loading...',
     'general.success' => 'Success',
     'general.error' => 'Error',
+    'general.correct_errors' => 'Please correct the following:',
 
     // Home Page
-    'home.welcome_title' => 'Welcome',
+    'home.open_opportunities' => 'Open to Internship Opportunities',
+    'home.greeting' => 'Hi, I\'m',
+    'home.role' => '💻 Computer Science Student at HKUST',
+    'home.bio' => 'Hello! I am currently pursuing a Bachelor\'s degree in Computer Science at The Hong Kong University of Science and Technology. Welcome to my website. I hope you can get to know me better through this website.',
+    'home.view_projects' => 'View Projects',
+    'home.download_cv' => 'Download CV',
+    'home.contact_me' => 'Contact Me',
+    'home.projects_count' => '10+',
+    'home.projects_label' => 'Projects',
+    'home.tech_stacks' => '8+',
+    'home.tech_stacks_label' => 'Tech Stacks',
+    'home.portfolio' => 'Portfolio',
     'home.featured_projects' => 'Featured Projects',
-    'home.view_all' => 'View All Projects',
+    'home.featured_description' => 'A selection of my recent work spanning web development, AI/ML, and software engineering.',
+    'home.view_all_projects' => 'View All Projects',
+    'home.expertise' => 'Expertise',
+    'home.technical_skills' => 'Technical Skills',
+    'home.skills_description' => 'Core competencies developed through coursework, projects, and self-learning.',
+    'home.see_all_skills' => 'See All Skills',
+    'home.education' => 'Education',
+    'home.academic_background' => 'Academic Background',
+    'home.academic_description' => 'My academic journey at one of Asia\'s top research universities.',
+    'home.cta_title' => 'Interested in Working Together?',
+    'home.cta_description' => 'I\'m actively seeking internship and graduate opportunities in software engineering. Let\'s build something great.',
+    'home.get_in_touch' => '✉ Get in Touch',
+    'home.view_resume' => '📄 View My Resume',
+    'home.currently_learning' => 'Currently learning',
+    'home.ai_fullstack' => 'AI + Full Stack',
+    'home.based_in' => 'Based in',
+    'home.hkust_cs' => 'HKUST CS',
+    'home.system_online' => 'System online',
+    'home.degree' => 'BSc in Computer Science',
+    'home.university' => 'Hong Kong University of Science and Technology',
+
+    // Skills Section
+    'skills.programming' => 'Programming',
+    'skills.programming_desc' => 'Python, Java, C++, JavaScript, TypeScript',
+    'skills.web_development' => 'Web Development',
+    'skills.web_development_desc' => 'React, Node.js, Express, HTML/CSS, REST APIs',
+    'skills.databases' => 'Databases',
+    'skills.databases_desc' => 'PostgreSQL, MongoDB, MySQL, Redis',
+    'skills.tools' => 'Tools & DevOps',
+    'skills.tools_desc' => 'Git, Docker, Linux, AWS, CI/CD',
+    'skills.title' => 'Skills',
+    'skills.no_skills' => 'No skills added yet',
+
+    // Contact Page
+    'contact.title' => 'Contact',
+    'contact.reach_out' => 'Reach Out',
+    'contact.get_in_touch' => 'Get in Touch',
+    'contact.description' => 'Have a question or opportunity? I\'d love to hear from you.',
+    'contact.information' => 'Contact Information',
+    'contact.send_message_section' => 'Send a Message',
+    'contact.first_name' => 'First Name',
+    'contact.last_name' => 'Last Name',
+    'contact.email' => 'Email',
+    'contact.subject' => 'Subject',
+    'contact.message' => 'Message',
+    'contact.send_btn' => 'Send Message',
+    'contact.available' => 'Available for Internship & Graduate Opportunities',
+    'contact.github' => 'GitHub',
+    'contact.instagram' => 'Instagram',
+    'contact.location' => 'Location',
+    'contact.email_label' => 'Email',
+    'contact.breadcrumb' => 'Contact',
 
     // Projects
     'projects.title' => 'Projects',
     'projects.featured' => 'Featured',
     'projects.all' => 'All Projects',
-    'projects.no_projects' => 'No projects found',
+    'projects.no_projects' => 'No featured projects are available yet.',
     'projects.technologies' => 'Technologies',
-
-    // Contact
-    'contact.title' => 'Contact',
-    'contact.name' => 'Name',
-    'contact.email' => 'Email',
-    'contact.message' => 'Message',
-    'contact.send' => 'Send Message',
-    'contact.thank_you' => 'Thank you for your message!',
-
-    // Skills
-    'skills.title' => 'Skills',
-    'skills.no_skills' => 'No skills added yet',
-
-    // Resume
-    'resume.title' => 'Resume',
-    'resume.download' => 'Download CV',
+    'projects.breadcrumb' => 'Projects',
 
     // Coursework
     'coursework.title' => 'Coursework',
     'coursework.no_coursework' => 'No coursework available',
+    'coursework.breadcrumb' => 'Coursework',
+
+    // Resume
+    'resume.title' => 'Resume',
+    'resume.download' => 'Download CV',
+    'resume.breadcrumb' => 'Resume',
+
+    // Footer
+    'footer.navigate' => 'Navigate',
+    'footer.academic' => 'Academic',
+    'footer.connect' => 'Connect',
+    'footer.bio' => 'Computer Science student at HKUST passionate about creating meaningful software that solves real-world problems.',
+    'footer.copyright' => '© :year Charlie Tam. All rights reserved.',
+
+    // Breadcrumb
+    'breadcrumb.home' => 'Home',
 
     // Admin
     'admin.dashboard' => 'Dashboard',

@@ -24,14 +24,14 @@
                     class="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/10 border border-blue-500/30 rounded-full text-sm text-blue-400 mb-6"
                 >
                     <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-                    Open to Internship Opportunities
+                    {{ __(‘messages.home.open_opportunities’) }}
                 </div>
 
                 <p
                     data-hero-item
                     class="text-lg text-gray-400 mb-2"
                 >
-                    Hi, I'm
+                    {{ __(‘messages.home.greeting’) }}
                 </p>
 
                 <h1
@@ -45,17 +45,14 @@
                     data-hero-item
                     class="text-xl text-blue-400 font-medium mb-6"
                 >
-                    💻 Computer Science Student at HKUST
+                    {{ __(‘messages.home.role’) }}
                 </p>
 
                 <p
                     data-hero-item
                     class="text-gray-400 text-lg leading-relaxed mb-8 max-w-lg"
                 >
-                    Hello! I am currently pursuing a Bachelor’s degree in Computer
-                    Science at The Hong Kong University of Science and Technology.
-                    Welcome to my website. I hope you can get to know me better
-                    through this website.
+                    {{ __(‘messages.home.bio’) }}
                 </p>
 
                 {{-- Hero Buttons --}}
@@ -68,7 +65,7 @@
                         href="{{ route('projects.index') }}"
                         class="inline-block px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors"
                     >
-                        View Projects
+                        {{ __('messages.home.view_projects') }}
                     </a>
 
                     <a
@@ -76,7 +73,7 @@
                         href="{{ route('resume') }}"
                         class="inline-block px-6 py-3 border border-gray-600 hover:border-gray-500 text-gray-300 hover:text-white font-medium rounded-lg transition-colors"
                     >
-                        Download CV
+                        {{ __('messages.home.download_cv') }}
                     </a>
 
                     <a
@@ -84,7 +81,7 @@
                         href="{{ route('contact') }}"
                         class="inline-block px-6 py-3 border border-gray-600 hover:border-gray-500 text-gray-300 hover:text-white font-medium rounded-lg transition-colors"
                     >
-                        Contact Me
+                        {{ __('messages.home.contact_me') }}
                     </a>
                 </div>
 
@@ -95,21 +92,21 @@
                 >
                     <div>
                         <p class="text-3xl font-bold text-white">
-                            10+
+                            {{ __('messages.home.projects_count') }}
                         </p>
 
                         <p class="text-sm text-gray-400">
-                            Projects
+                            {{ __('messages.home.projects_label') }}
                         </p>
                     </div>
 
                     <div>
                         <p class="text-3xl font-bold text-white">
-                            8+
+                            {{ __('messages.home.tech_stacks') }}
                         </p>
 
                         <p class="text-sm text-gray-400">
-                            Tech Stacks
+                            {{ __('messages.home.tech_stacks_label') }}
                         </p>
                     </div>
                 </div>
@@ -135,11 +132,11 @@
                             class="bg-gray-900 border border-blue-500/40 rounded-xl px-4 py-3 shadow-lg shadow-blue-500/10"
                         >
                             <p class="text-xs text-gray-400">
-                                Currently learning
+                                {{ __('messages.home.currently_learning') }}
                             </p>
 
                             <p class="text-sm font-semibold text-blue-400">
-                                AI + Full Stack
+                                {{ __('messages.home.ai_fullstack') }}
                             </p>
                         </div>
                     </div>
@@ -151,11 +148,11 @@
                             class="bg-gray-900 border border-purple-500/40 rounded-xl px-4 py-3 shadow-lg shadow-purple-500/10"
                         >
                             <p class="text-xs text-gray-400">
-                                Based in
+                                {{ __('messages.home.based_in') }}
                             </p>
 
                             <p class="text-sm font-semibold text-purple-400">
-                                HKUST CS
+                                {{ __('messages.home.hkust_cs') }}
                             </p>
                         </div>
                     </div>
@@ -182,7 +179,7 @@
                             <div class="flex items-center gap-2 mb-5">
                                 <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
                                 <span class="text-xs text-green-400">
-                                    System online
+                                    {{ __('messages.home.system_online') }}
                                 </span>
                             </div>
 
@@ -316,16 +313,15 @@
             class="text-center mb-12"
         >
             <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">
-                Portfolio
+                {{ __('messages.home.portfolio') }}
             </p>
 
             <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
-                Featured Projects
+                {{ __('messages.home.featured_projects') }}
             </h2>
 
             <p class="text-gray-400 max-w-2xl mx-auto">
-                A selection of my recent work spanning web development,
-                AI/ML, and software engineering.
+                {{ __('messages.home.featured_description') }}
             </p>
         </div>
 
@@ -341,7 +337,7 @@
             @empty
                 <div class="md:col-span-2 lg:col-span-3 text-center py-12">
                     <p class="text-gray-400">
-                        No featured projects are available yet.
+                        {{ __('messages.projects.no_projects') }}
                     </p>
                 </div>
             @endforelse
@@ -357,7 +353,7 @@
                 href="{{ route('projects.index') }}"
                 class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 font-medium transition-colors"
             >
-                <span>View All Projects</span>
+                <span>{{ __('messages.home.view_all_projects') }}</span>
                 <span data-arrow aria-hidden="true">→</span>
             </a>
         </div>
@@ -374,16 +370,15 @@
             class="text-center mb-12"
         >
             <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">
-                Expertise
+                {{ __('messages.home.expertise') }}
             </p>
 
             <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
-                Technical Skills
+                {{ __('messages.home.technical_skills') }}
             </h2>
 
             <p class="text-gray-400 max-w-2xl mx-auto">
-                Core competencies developed through coursework, projects,
-                and self-learning.
+                {{ __('messages.home.skills_description') }}
             </p>
         </div>
 
@@ -403,11 +398,11 @@
                 </span>
 
                 <h3 class="text-lg font-semibold text-white mb-2">
-                    Programming
+                    {{ __('messages.skills.programming') }}
                 </h3>
 
                 <p class="text-sm text-gray-400">
-                    Python, Java, C++, JavaScript, TypeScript
+                    {{ __('messages.skills.programming_desc') }}
                 </p>
             </div>
 
@@ -422,11 +417,11 @@
                 </span>
 
                 <h3 class="text-lg font-semibold text-white mb-2">
-                    Web Development
+                    {{ __('messages.skills.web_development') }}
                 </h3>
 
                 <p class="text-sm text-gray-400">
-                    React, Node.js, Express, HTML/CSS, REST APIs
+                    {{ __('messages.skills.web_development_desc') }}
                 </p>
             </div>
 
@@ -441,11 +436,11 @@
                 </span>
 
                 <h3 class="text-lg font-semibold text-white mb-2">
-                    Databases
+                    {{ __('messages.skills.databases') }}
                 </h3>
 
                 <p class="text-sm text-gray-400">
-                    PostgreSQL, MongoDB, MySQL, Redis
+                    {{ __('messages.skills.databases_desc') }}
                 </p>
             </div>
 
@@ -460,11 +455,11 @@
                 </span>
 
                 <h3 class="text-lg font-semibold text-white mb-2">
-                    Tools & DevOps
+                    {{ __('messages.skills.tools') }}
                 </h3>
 
                 <p class="text-sm text-gray-400">
-                    Git, Docker, Linux, AWS, CI/CD
+                    {{ __('messages.skills.tools_desc') }}
                 </p>
             </div>
         </div>
@@ -479,7 +474,7 @@
                 href="{{ route('skills') }}"
                 class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 font-medium transition-colors"
             >
-                <span>See All Skills</span>
+                <span>{{ __('messages.home.see_all_skills') }}</span>
                 <span data-arrow aria-hidden="true">→</span>
             </a>
         </div>
@@ -496,15 +491,15 @@
             class="text-center mb-12"
         >
             <p class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2">
-                Education
+                {{ __('messages.home.education') }}
             </p>
 
             <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
-                Academic Background
+                {{ __('messages.home.academic_background') }}
             </h2>
 
             <p class="text-gray-400 max-w-2xl mx-auto">
-                My academic journey at one of Asia's top research universities.
+                {{ __('messages.home.academic_description') }}
             </p>
         </div>
 
@@ -532,11 +527,11 @@
                     {{-- Education Information --}}
                     <div>
                         <h3 class="text-xl font-semibold text-white">
-                            BSc in Computer Science
+                            {{ __('messages.home.degree') }}
                         </h3>
 
                         <p class="text-gray-400 mt-1">
-                            Hong Kong University of Science and Technology
+                            {{ __('messages.home.university') }}
                         </p>
                     </div>
                 </div>
@@ -558,12 +553,11 @@
 
             <div class="relative">
                 <h2 class="text-3xl font-bold text-white mb-4">
-                    Interested in Working Together?
+                    {{ __('messages.home.cta_title') }}
                 </h2>
 
                 <p class="text-gray-300 max-w-xl mx-auto mb-8">
-                    I'm actively seeking internship and graduate opportunities
-                    in software engineering. Let's build something great.
+                    {{ __('messages.home.cta_description') }}
                 </p>
 
                 <div class="flex flex-wrap justify-center gap-4">
@@ -572,7 +566,7 @@
                         href="{{ route('contact') }}"
                         class="inline-block px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors"
                     >
-                        ✉ Get in Touch
+                        {{ __('messages.home.get_in_touch') }}
                     </a>
 
                     <a
@@ -580,7 +574,7 @@
                         href="{{ route('resume') }}"
                         class="inline-block px-6 py-3 border border-gray-500 hover:border-gray-400 text-gray-300 hover:text-white font-medium rounded-lg transition-colors"
                     >
-                        📄 View My Resume
+                        {{ __('messages.home.view_resume') }}
                     </a>
                 </div>
             </div>

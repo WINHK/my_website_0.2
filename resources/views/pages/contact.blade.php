@@ -19,11 +19,11 @@
                     data-motion-link
                     class="inline-block hover:text-blue-400 transition-colors"
                 >
-                    Home
+                    {{ __('messages.breadcrumb.home') }}
                 </a>
 
                 <span class="mx-2" aria-hidden="true">›</span>
-                <span class="text-gray-200">Contact</span>
+                <span class="text-gray-200">{{ __('messages.contact.breadcrumb') }}</span>
             </nav>
 
             {{-- Header --}}
@@ -32,22 +32,21 @@
                     data-page-intro-item
                     class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2"
                 >
-                    Reach Out
+                    {{ __('messages.contact.reach_out') }}
                 </p>
 
                 <h1
                     data-page-intro-item
                     class="text-3xl sm:text-4xl font-bold text-white mb-4"
                 >
-                    Get in Touch
+                    {{ __('messages.contact.get_in_touch') }}
                 </h1>
 
                 <p
                     data-page-intro-item
                     class="text-gray-400 max-w-2xl mx-auto"
                 >
-                    Have a question or opportunity? I'd love to hear
-                    from you.
+                    {{ __('messages.contact.description') }}
                 </p>
             </div>
         </div>
@@ -57,7 +56,7 @@
             {{-- Contact information --}}
             <div data-reveal class="space-y-6">
                 <h2 class="text-xl font-semibold text-white mb-6">
-                    Contact Information
+                    {{ __('messages.contact.information') }}
                 </h2>
 
                 <div data-list-group class="space-y-4">
@@ -77,7 +76,7 @@
                         </div>
 
                         <div class="min-w-0">
-                            <p class="text-sm text-gray-400">Email</p>
+                            <p class="text-sm text-gray-400">{{ __('messages.contact.email_label') }}</p>
                             <p class="text-gray-200 break-all">
                                 twtamaa@connect.ust.hk
                             </p>
@@ -102,7 +101,7 @@
                         </div>
 
                         <div>
-                            <p class="text-sm text-gray-400">GitHub</p>
+                            <p class="text-sm text-gray-400">{{ __('messages.contact.github') }}</p>
                             <p class="text-gray-200">github.com/WINHK</p>
                         </div>
                     </a>
@@ -125,7 +124,7 @@
                         </div>
 
                         <div>
-                            <p class="text-sm text-gray-400">Instagram</p>
+                            <p class="text-sm text-gray-400">{{ __('messages.contact.instagram') }}</p>
                             <p class="text-gray-200">@winhk520</p>
                         </div>
                     </a>
@@ -145,7 +144,7 @@
                         </div>
 
                         <div>
-                            <p class="text-sm text-gray-400">Location</p>
+                            <p class="text-sm text-gray-400">{{ __('messages.contact.location') }}</p>
                             <p class="text-gray-200">Hong Kong SAR</p>
                         </div>
                     </div>
@@ -162,8 +161,7 @@
                         </span>
 
                         <p class="text-green-400 text-sm font-medium">
-                            Available for Internship &amp; Graduate
-                            Opportunities
+                            {{ __('messages.contact.available') }}
                         </p>
                     </div>
                 </div>
@@ -176,7 +174,7 @@
                 class="bg-gray-900 border border-gray-800 rounded-xl p-6 sm:p-8 hover:border-gray-700 transition-colors"
             >
                 <h2 class="text-xl font-semibold text-white mb-6">
-                    Send a Message
+                    {{ __('messages.contact.send_message_section') }}
                 </h2>
 
                 @if(session('success'))
@@ -195,7 +193,7 @@
                         class="mb-6 bg-red-500/10 border border-red-500/30 text-red-400 px-4 py-3 rounded-lg text-sm"
                     >
                         <p class="font-medium mb-2">
-                            Please correct the following:
+                            {{ __('messages.general.correct_errors') }}
                         </p>
 
                         <ul class="list-disc list-inside space-y-1">
@@ -219,7 +217,7 @@
                                 for="first_name"
                                 class="block text-sm text-gray-400 mb-1"
                             >
-                                First Name
+                                {{ __('messages.contact.first_name') }}
                             </label>
 
                             <input
@@ -238,7 +236,7 @@
                                 for="last_name"
                                 class="block text-sm text-gray-400 mb-1"
                             >
-                                Last Name
+                                {{ __('messages.contact.last_name') }}
                             </label>
 
                             <input
@@ -258,7 +256,7 @@
                             for="email"
                             class="block text-sm text-gray-400 mb-1"
                         >
-                            Email
+                            {{ __('messages.contact.email') }}
                         </label>
 
                         <input
@@ -277,7 +275,7 @@
                             for="subject"
                             class="block text-sm text-gray-400 mb-1"
                         >
-                            Subject
+                            {{ __('messages.contact.subject') }}
                         </label>
 
                         <input
@@ -295,7 +293,7 @@
                             for="body"
                             class="block text-sm text-gray-400 mb-1"
                         >
-                            Message
+                            {{ __('messages.contact.message') }}
                         </label>
 
                         <textarea
@@ -313,7 +311,7 @@
                         data-arrow-link
                         class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow-lg shadow-blue-600/20 transition-colors"
                     >
-                        <span>Send Message</span>
+                        <span>{{ __('messages.contact.send_btn') }}</span>
                         <span data-arrow aria-hidden="true">→</span>
                     </button>
                 </form>
