@@ -24,14 +24,14 @@
                     class="inline-flex items-center gap-2 px-4 py-2 bg-blue-500/10 border border-blue-500/30 rounded-full text-sm text-blue-400 mb-6"
                 >
                     <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
-                    {{ __(‘messages.home.open_opportunities’) }}
+                    {{ __('messages.home.open_opportunities') }}
                 </div>
 
                 <p
                     data-hero-item
                     class="text-lg text-gray-400 mb-2"
                 >
-                    {{ __(‘messages.home.greeting’) }}
+                    {{ __('messages.home.greeting') }}
                 </p>
 
                 <h1
@@ -45,14 +45,14 @@
                     data-hero-item
                     class="text-xl text-blue-400 font-medium mb-6"
                 >
-                    {{ __(‘messages.home.role’) }}
+                    {{ __('messages.home.role') }}
                 </p>
 
                 <p
                     data-hero-item
                     class="text-gray-400 text-lg leading-relaxed mb-8 max-w-lg"
                 >
-                    {{ __(‘messages.home.bio’) }}
+                    {{ __('messages.home.bio') }}
                 </p>
 
                 {{-- Hero Buttons --}}
