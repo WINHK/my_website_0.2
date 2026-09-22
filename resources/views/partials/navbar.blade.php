@@ -15,7 +15,7 @@
             </a>
 
             {{-- Desktop Navigation --}}
-            <div class="hidden md:flex items-center gap-6">
+            <div class="hidden md:flex items-center gap-6 flex-1 justify-center">
                 <a
                     data-navbar-link
                     href="{{ route('home') }}"
@@ -102,6 +102,27 @@
                            shadow-lg shadow-blue-600/20 transition-colors"
                 >
                     Hire Me
+                </a>
+            </div>
+
+            {{-- Language Switcher --}}
+            <div class="hidden md:flex items-center gap-2 ml-6">
+                @php
+                    $currentLocale = app()->getLocale();
+                @endphp
+                <a href="{{ request()->fullUrlWithQuery(['lang' => 'en']) }}"
+                   class="px-2 py-1 rounded text-xs transition-colors
+                          {{ $currentLocale === 'en'
+                              ? 'bg-blue-600 text-white'
+                              : 'text-gray-300 hover:text-white' }}">
+                    EN
+                </a>
+                <a href="{{ request()->fullUrlWithQuery(['lang' => 'zh-HK']) }}"
+                   class="px-2 py-1 rounded text-xs transition-colors
+                          {{ $currentLocale === 'zh-HK'
+                              ? 'bg-blue-600 text-white'
+                              : 'text-gray-300 hover:text-white' }}">
+                    繁
                 </a>
             </div>
 
@@ -251,6 +272,27 @@
             >
                 Hire Me
             </a>
+
+            {{-- Mobile Language Switcher --}}
+            <div class="pt-3 mt-3 border-t border-gray-800 flex gap-2">
+                @php
+                    $currentLocale = app()->getLocale();
+                @endphp
+                <a href="{{ request()->fullUrlWithQuery(['lang' => 'en']) }}"
+                   class="flex-1 px-3 py-2 rounded text-sm text-center transition-colors
+                          {{ $currentLocale === 'en'
+                              ? 'bg-blue-600 text-white'
+                              : 'text-gray-300 hover:text-white hover:bg-gray-800' }}">
+                    English
+                </a>
+                <a href="{{ request()->fullUrlWithQuery(['lang' => 'zh-HK']) }}"
+                   class="flex-1 px-3 py-2 rounded text-sm text-center transition-colors
+                          {{ $currentLocale === 'zh-HK'
+                              ? 'bg-blue-600 text-white'
+                              : 'text-gray-300 hover:text-white hover:bg-gray-800' }}">
+                    中文（香港）
+                </a>
+            </div>
         </div>
     </div>
 </nav>
