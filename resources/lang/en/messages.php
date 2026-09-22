@@ -68,6 +68,18 @@ return [
     'home.degree' => 'BSc in Computer Science',
     'home.university' => 'Hong Kong University of Science and Technology',
 
+    // About Page
+    'about.title' => 'About',
+    'about.about_me' => 'About Me',
+    'about.get_to_know' => 'Get to Know Me',
+    'about.description' => 'The person behind the code — my background, interests, and aspirations.',
+    'about.education' => 'Education',
+    'about.interests' => 'Interests',
+    'about.aspirations' => 'Aspirations',
+    'about.me' => 'Tsz Wun TAM',
+    'about.role' => 'Computer Science @ HKUST · Aspiring Software Engineer',
+    'about.breadcrumb' => 'About',
+
     // Skills Section
     'skills.programming' => 'Programming',
     'skills.programming_desc' => 'Python, Java, C++, JavaScript, TypeScript',
@@ -79,6 +91,7 @@ return [
     'skills.tools_desc' => 'Git, Docker, Linux, AWS, CI/CD',
     'skills.title' => 'Skills',
     'skills.no_skills' => 'No skills added yet',
+    'skills.breadcrumb' => 'Skills',
 
     // Contact Page
     'contact.title' => 'Contact',
@@ -107,6 +120,11 @@ return [
     'projects.no_projects' => 'No featured projects are available yet.',
     'projects.technologies' => 'Technologies',
     'projects.breadcrumb' => 'Projects',
+    'projects.my_projects' => 'My Projects',
+    'projects.description' => 'Showcasing some of my recent and noteworthy projects.',
+    'projects.view_project' => 'View Project',
+    'projects.visit_live' => 'Visit Live Site',
+    'projects.view_code' => 'View Code',
 
     // Coursework
     'coursework.title' => 'Coursework',
@@ -117,6 +135,7 @@ return [
     'resume.title' => 'Resume',
     'resume.download' => 'Download CV',
     'resume.breadcrumb' => 'Resume',
+    'resume.download_cv' => 'Download My CV',
 
     // Footer
     'footer.navigate' => 'Navigate',

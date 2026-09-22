@@ -19,13 +19,13 @@
                     data-motion-link
                     class="inline-block transition-colors hover:text-blue-400"
                 >
-                    Home
+                    {{ __('messages.breadcrumb.home') }}
                 </a>
 
                 <span class="mx-2" aria-hidden="true">›</span>
 
                 <span class="text-gray-200" aria-current="page">
-                    Projects
+                    {{ __('messages.projects.breadcrumb') }}
                 </span>
             </nav>
 
@@ -35,14 +35,14 @@
                     data-page-intro-item
                     class="mb-2 text-sm font-medium uppercase tracking-wider text-blue-400"
                 >
-                    Portfolio
+                    {{ __('messages.home.portfolio') }}
                 </p>
 
                 <h1
                     data-page-intro-item
                     class="mb-4 text-3xl font-bold text-white sm:text-4xl"
                 >
-                    My Projects
+                    {{ __('messages.projects.my_projects') }}
                 </h1>
 
                 <p

@@ -19,11 +19,11 @@
                     class="inline-block hover:text-blue-400 transition-colors"
                     data-motion-link
                 >
-                    Home
+                    {{ __('messages.breadcrumb.home') }}
                 </a>
 
                 <span class="mx-2" aria-hidden="true">›</span>
-                <span class="text-gray-200">Coursework</span>
+                <span class="text-gray-200">{{ __('messages.coursework.breadcrumb') }}</span>
             </nav>
 
             {{-- Header --}}
@@ -32,22 +32,21 @@
                     data-page-intro-item
                     class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2"
                 >
-                    Academic
+                    {{ __('messages.footer.academic') }}
                 </p>
 
                 <h1
                     data-page-intro-item
                     class="text-3xl sm:text-4xl font-bold text-white mb-4"
                 >
-                    Coursework &amp; Academic Work
+                    {{ __('messages.coursework.title') }}
                 </h1>
 
                 <p
                     data-page-intro-item
                     class="text-gray-400 max-w-2xl mx-auto"
                 >
-                    Selected assignments, reports, and projects from my
-                    HKUST curriculum.
+                    {{ __('messages.coursework.breadcrumb') }}
                 </p>
             </div>
         </div>

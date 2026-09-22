@@ -68,6 +68,18 @@ return [
     'home.degree' => '計算機科學學士學位',
     'home.university' => '香港科技大學',
 
+    // 關於頁面
+    'about.title' => '關於',
+    'about.about_me' => '關於我',
+    'about.get_to_know' => '了解我',
+    'about.description' => '代碼背後的人 — 我的背景、興趣和抱負。',
+    'about.education' => '教育',
+    'about.interests' => '興趣',
+    'about.aspirations' => '抱負',
+    'about.me' => 'Tsz Wun TAM',
+    'about.role' => '香港科技大學計算機科學學生 · 有抱負的軟件工程師',
+    'about.breadcrumb' => '關於',
+
     // 技能部分
     'skills.programming' => '編程',
     'skills.programming_desc' => 'Python、Java、C++、JavaScript、TypeScript',
@@ -79,6 +91,7 @@ return [
     'skills.tools_desc' => 'Git、Docker、Linux、AWS、CI/CD',
     'skills.title' => '技能',
     'skills.no_skills' => '還沒有添加技能',
+    'skills.breadcrumb' => '技能',
 
     // 聯絡頁面
     'contact.title' => '聯絡',
@@ -107,6 +120,11 @@ return [
     'projects.no_projects' => '暫無精選項目。',
     'projects.technologies' => '技術',
     'projects.breadcrumb' => '項目',
+    'projects.my_projects' => '我的項目',
+    'projects.description' => '展示我最近和值得注意的一些項目。',
+    'projects.view_project' => '查看項目',
+    'projects.visit_live' => '訪問實時網站',
+    'projects.view_code' => '查看代碼',
 
     // 課程作業
     'coursework.title' => '課程作業',
@@ -117,6 +135,7 @@ return [
     'resume.title' => '履歷',
     'resume.download' => '下載簡歷',
     'resume.breadcrumb' => '履歷',
+    'resume.download_cv' => '下載我的簡歷',
 
     // 頁腳
     'footer.navigate' => '導航',

@@ -19,11 +19,11 @@
                     data-motion-link
                     class="inline-block hover:text-blue-400 transition-colors"
                 >
-                    Home
+                    {{ __('messages.breadcrumb.home') }}
                 </a>
 
                 <span class="mx-2" aria-hidden="true">›</span>
-                <span class="text-gray-200">Skills</span>
+                <span class="text-gray-200">{{ __('messages.skills.breadcrumb') }}</span>
             </nav>
 
             {{-- Header --}}
@@ -32,22 +32,21 @@
                     data-page-intro-item
                     class="text-sm text-blue-400 font-medium uppercase tracking-wider mb-2"
                 >
-                    Capabilities
+                    {{ __('messages.home.expertise') }}
                 </p>
 
                 <h1
                     data-page-intro-item
                     class="text-3xl sm:text-4xl font-bold text-white mb-4"
                 >
-                    Technical Skills
+                    {{ __('messages.home.technical_skills') }}
                 </h1>
 
                 <p
                     data-page-intro-item
                     class="text-gray-400 max-w-2xl mx-auto"
                 >
-                    A comprehensive overview of my technical toolkit
-                    and proficiency levels.
+                    {{ __('messages.home.skills_description') }}
                 </p>
             </div>
         </div>

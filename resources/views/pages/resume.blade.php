@@ -19,11 +19,11 @@
                     data-motion-link
                     class="inline-block transition-colors hover:text-blue-400"
                 >
-                    Home
+                    {{ __('messages.breadcrumb.home') }}
                 </a>
 
                 <span class="mx-2" aria-hidden="true">›</span>
-                <span class="text-gray-200">Resume</span>
+                <span class="text-gray-200">{{ __('messages.resume.breadcrumb') }}</span>
             </nav>
 
             {{-- Header --}}
@@ -32,21 +32,21 @@
                     data-page-intro-item
                     class="mb-2 text-sm font-medium uppercase tracking-wider text-blue-400"
                 >
-                    Career
+                    {{ __('messages.footer.academic') }}
                 </p>
 
                 <h1
                     data-page-intro-item
                     class="mb-4 text-3xl font-bold text-white sm:text-4xl"
                 >
-                    Resume / CV
+                    {{ __('messages.resume.title') }}
                 </h1>
 
                 <p
                     data-page-intro-item
                     class="mx-auto max-w-2xl text-gray-400"
                 >
-                    My education, skills, and qualifications at a glance.
+                    {{ __('messages.resume.download_cv') }}
                 </p>
             </header>
         </div>
